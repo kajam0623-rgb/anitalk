@@ -1,11 +1,14 @@
 import streamlit as st
 import google.generativeai as genai
 import gems_config as gems
+import os
+from dotenv import load_dotenv
 
 # ==========================================
 # 1. 설정
 # ==========================================
-API_KEY = "AIzaSyCfK9rdtWHke02zKqXH25mgxSsEytjU4Eo"
+load_dotenv()
+API_KEY = os.getenv("GEMINI_API_KEY")
 genai.configure(api_key=API_KEY)
 
 # ==========================================

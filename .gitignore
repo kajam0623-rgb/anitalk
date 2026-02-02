@@ -3,6 +3,9 @@ __pycache__/
 *.py[cod]
 *.so
 
+# Environment (API 키 보호!)
+.env
+
 # Virtual environments
 venv/
 .env
